@@ -44,9 +44,12 @@ export class DateUtils {
   ): boolean => {
     d?.setHours(0, 0, 0, 0);
     let res = true;
-    // Monday closed
-    const day = (d || new Date()).getDay();
-    if (day === 1) {
+    const date = d || new Date();
+    const isExceptionalOpenMonday =
+      date.getFullYear() === 2026 &&
+      date.getMonth() === 11 &&
+      (date.getDate() === 21 || date.getDate() === 28);
+    if (date.getDay() === 1 && !isExceptionalOpenMonday) {
       res = false;
     }
     // get and inject specific closed day from closing days form

@@ -2,6 +2,11 @@
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 10.1.2.
 
+## Jours d'ouverture
+
+Les lundis sont fermés, sauf les 21 et 28 décembre 2026. Une fermeture
+ponctuelle configurée pour ces dates reste prioritaire.
+
 ## Development server
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
